@@ -2,7 +2,7 @@
 
 A 13-stage curriculum site for the Great Highland Bagpipe, built for students and instructors of the Border Highlanders. Static Astro site deployed to GitHub Pages.
 
-**Live site:** https://bhunter-uidaho.github.io/BorderHighlanders-introToPiping/
+**Live site:** https://benhunter78.github.io/BorderHighlanders-introToPiping/
 
 ## What's here
 

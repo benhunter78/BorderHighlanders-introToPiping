@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import StageCard from '../../components/StageCard.astro';
+import stages from '../../data/stages.ts';
+
+const sem1 = stages.filter((s) => s.semester === 1);
+const sem2 = stages.filter((s) => s.semester === 2);
+---
+<BaseLayout title="All Stages">
+  <section class="max-w-6xl mx-auto px-4 py-10">
+    <p class="uppercase tracking-widest text-tartan-500 text-xs">Curriculum at a Glance</p>
+    <h1 class="mt-2 text-3xl sm:text-4xl font-display font-semibold text-tartan-900">All thirteen stages</h1>
+    <p class="mt-3 max-w-3xl text-tartan-700">
+      Each stage is a durable teaching milestone — not a specific week or a specific student. Use the suggested pacing as a starting point.
+      If a student is not ready to advance, stay where you are. The calendar serves the student, not the other way around.
+    </p>
+  </section>
+
+  <section class="max-w-6xl mx-auto px-4 pb-10">
+    <h2 class="text-2xl font-display font-semibold text-tartan-900">Semester 1 — Practice Chanter Foundations</h2>
+    <div class="mt-5 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      {sem1.map((s) => <StageCard stage={s} />)}
+    </div>
+  </section>
+
+  <section class="max-w-6xl mx-auto px-4 pb-16">
+    <h2 class="text-2xl font-display font-semibold text-tartan-900">Semester 2 — Tunes, Embellishments & Band Readiness</h2>
+    <div class="mt-5 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      {sem2.map((s) => <StageCard stage={s} />)}
+    </div>
+  </section>
+</BaseLayout>

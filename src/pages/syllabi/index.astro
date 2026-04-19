@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import HandoutList from '../../components/HandoutList.astro';
+import { getSyllabiByCategory } from '../../data/syllabi.ts';
+
+const grouped = getSyllabiByCategory();
+const categoryOrder = ['Syllabi', 'Rubrics', 'Final Exam', 'Course Outlines', 'Other'];
+const categories = categoryOrder.filter((c) => grouped[c]);
+---
+<BaseLayout title="Syllabi & Rubrics">
+  <section class="bg-tartan-800 text-tartan-50">
+    <div class="max-w-5xl mx-auto px-4 py-10">
+      <p class="uppercase tracking-widest text-tartan-200 text-xs">_Syllabi & Assessment</p>
+      <h1 class="mt-1 text-3xl sm:text-4xl font-display font-semibold text-white">Syllabi, Rubrics & Assessment</h1>
+      <p class="mt-3 text-tartan-100 max-w-3xl">
+        Every syllabus version from Fall 2022 through Spring 2024, the Scale Rubric, and the Final Grading Rubric. Use the rubrics as written —
+        they have been refined across several semesters of teaching.
+      </p>
+    </div>
+  </section>
+
+  <section class="max-w-5xl mx-auto px-4 py-10 space-y-10">
+    <div class="card p-5 border-tartan-400 bg-tartan-100/50">
+      <h2 class="text-xl font-display font-semibold text-tartan-900">Rubrics at a glance</h2>
+      <div class="mt-3 grid md:grid-cols-2 gap-4 text-sm text-tartan-800">
+        <div>
+          <p class="font-semibold">Scale Rubric (100 pts, two parts)</p>
+          <ul class="mt-1 list-disc list-outside pl-5 space-y-1">
+            <li>Part 1 — Full Scale (50 pts) — after Stage 4</li>
+            <li>Part 2 — Scale with Grace Notes (50 pts) — after Stage 6</li>
+          </ul>
+        </div>
+        <div>
+          <p class="font-semibold">Final Rubric (25 pts, five dimensions)</p>
+          <ul class="mt-1 list-disc list-outside pl-5 space-y-1">
+            <li>Scale with grace notes (8 pts)</li>
+            <li>G-D-E grace notes (8 pts)</li>
+            <li>D throws (6 pts)</li>
+            <li>Scots Wha Hae performance (8 pts)</li>
+            <li>Piobaireachd oral definition (2 pts)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    {categories.map((category) => (
+      <div>
+        <h2 class="text-2xl font-display font-semibold text-tartan-900 mb-4">{category}</h2>
+        <HandoutList handouts={grouped[category]} basePath="syllabi" />
+      </div>
+    ))}
+  </section>
+</BaseLayout>

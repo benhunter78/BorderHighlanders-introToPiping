@@ -1,0 +1,44 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import HandoutList from '../../components/HandoutList.astro';
+import { getListeningItems } from '../../data/listening.ts';
+
+const items = getListeningItems();
+---
+<BaseLayout title="Listening Library">
+  <section class="bg-tartan-800 text-tartan-50">
+    <div class="max-w-4xl mx-auto px-4 py-10">
+      <p class="uppercase tracking-widest text-tartan-200 text-xs">_Listening Library</p>
+      <h1 class="mt-1 text-3xl sm:text-4xl font-display font-semibold text-white">Listening Library</h1>
+      <p class="mt-3 text-tartan-100 max-w-3xl">
+        Listening is the Seven Habits rule that gets skipped most easily and matters most for long-term progress.
+        This library grows over time — start here, then build a personal listening library.
+      </p>
+    </div>
+  </section>
+
+  <section class="max-w-4xl mx-auto px-4 py-10 space-y-8">
+    {items.map((item) => (
+      <div class="card p-5">
+        <h2 class="text-xl font-display font-semibold text-tartan-900">{item.label}</h2>
+        {item.note && <p class="mt-2 text-tartan-700">{item.note}</p>}
+      </div>
+    ))}
+
+    {items.length > 0 && (
+      <div>
+        <h2 class="text-2xl font-display font-semibold text-tartan-900 mb-3">All listening files</h2>
+        <HandoutList handouts={items} basePath="listening" />
+      </div>
+    )}
+
+    <div class="card p-5 bg-tartan-100/60 border-tartan-300">
+      <h3 class="font-display text-lg text-tartan-900">Suggested listening to build out</h3>
+      <ul class="mt-2 list-disc list-outside pl-5 text-tartan-800 space-y-1">
+        <li>Recordings of the tunes in this curriculum: Scots Wha Hae, Rowan Tree, Mairi's Wedding, Skye Boat Song, Wings, Young Man.</li>
+        <li>Examples of each tune type covered in Semester 2 — marches in 3/4, 4/4, 2/4; jigs; 6/8 marches; piobaireachd; MSRs.</li>
+        <li>Contemporary players such as Gordon Duncan.</li>
+      </ul>
+    </div>
+  </section>
+</BaseLayout>

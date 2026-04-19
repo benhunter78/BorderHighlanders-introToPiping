@@ -1,0 +1,69 @@
+---
+import type { Handout } from '../data/stages';
+
+interface Props {
+  handouts: Handout[];
+  basePath: string; // e.g. "handouts/stage-01" or "reference"
+}
+
+const { handouts, basePath } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+function href(file: string) {
+  return `${base}/${basePath}/${file}`;
+}
+
+function formatSize(bytes: number) {
+  if (bytes < 1024) return `${bytes} B`;
+  if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(0)} KB`;
+  return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
+}
+
+function typeLabel(ext: string) {
+  const map: Record<string, string> = {
+    pdf: 'PDF',
+    mp3: 'Audio',
+    m4a: 'Audio',
+    docx: 'Word',
+    svg: 'SVG',
+    png: 'Image',
+    jpg: 'Image',
+    jpeg: 'Image',
+  };
+  return map[ext] ?? ext.toUpperCase();
+}
+
+function iconFor(ext: string) {
+  if (ext === 'mp3' || ext === 'm4a') return '♪';
+  if (ext === 'pdf') return '📄';
+  if (ext === 'docx') return '📝';
+  if (['png', 'jpg', 'jpeg', 'svg'].includes(ext)) return '🖼';
+  return '•';
+}
+---
+<ul class="divide-y divide-tartan-200 border border-tartan-200 rounded-lg bg-white">
+  {handouts.map((h) => (
+    <li class="p-4 flex flex-wrap gap-3 items-center justify-between">
+      <div class="min-w-0 flex-1">
+        <div class="flex items-center gap-2 flex-wrap">
+          <span aria-hidden="true" class="text-tartan-400">{iconFor(h.ext)}</span>
+          <span class="font-medium text-tartan-900">{h.label ?? h.original}</span>
+          <span class="text-xs uppercase tracking-wider text-tartan-500 bg-tartan-100 px-1.5 py-0.5 rounded">{typeLabel(h.ext)}</span>
+        </div>
+        {h.label && h.label !== h.original && (
+          <p class="text-xs text-tartan-500 mt-0.5 truncate">Original: {h.original}</p>
+        )}
+      </div>
+      <div class="flex items-center gap-2">
+        <span class="text-xs text-tartan-500">{formatSize(h.size)}</span>
+        {(h.ext === 'pdf' || h.ext === 'svg' || ['png', 'jpg', 'jpeg'].includes(h.ext)) && (
+          <a class="btn-ghost text-sm" href={href(h.file)} target="_blank" rel="noopener">Open</a>
+        )}
+        {(h.ext === 'mp3' || h.ext === 'm4a') && (
+          <audio class="max-w-[220px]" controls preload="none" src={href(h.file)}></audio>
+        )}
+        <a class="btn-ghost text-sm" href={href(h.file)} download>Download</a>
+      </div>
+    </li>
+  ))}
+</ul>

@@ -1,0 +1,1624 @@
+
+
+The Stepwise Piper
+
+An instructor's guide to teaching new students the Great Highland Bagpipe
+
+Thirteen stages from first sound to band-ready performance
+
+For instructors in the band
+
+
+
+Contents
+
+The guide is organized into five parts:
+
+Part 1 — How to Use This Guide. What's in the folder, how the guide is organized, how the checkpoints work.
+
+Part 2 — The Teaching Philosophy. The three ideas behind the curriculum; the Seven Habits summary.
+
+Part 3 — Curriculum at a Glance & Suggested Semester Pacing. The thirteen stages listed, with a week-by-week mapping for a 14-week semester.
+
+Part 4 — Stage-by-Stage Guide. The heart of the document. Each of the 13 stages has: why it matters, learning objectives, a teaching plan, common pitfalls, a mastery checkpoint, and the files you'll use.
+
+Part 5 — Assessment, Reference, Listening, and the Transition to Pipes. Rubrics explained, the reference materials index, the listening library, and notes on when to move students from practice chanter to pipes.
+
+
+
+For jump-to-a-stage navigation, see Curriculum at a Glance (next page) or the Appendix at the end.
+
+
+
+How to Use This Guide
+
+This guide is the map for teaching a new student from their first touch of a practice chanter through their first band performance. It is organized into thirteen skill stages. Each stage is a durable teaching milestone — not a specific week or a specific student — so you can use this guide whether you are running a formal semester-long course or working one-on-one with a band recruit.
+
+Each stage contains: what the student should be able to do at the end of it, why the stage matters, a teaching plan, common pitfalls to watch for, a mastery checkpoint the student must pass before moving on, and the list of files you will use from that stage's folder. Files are kept in folders named to match the stage — when the guide references a file, that file is in the folder for the current stage unless marked otherwise.
+
+The folder structure you'll see when you open the curriculum folder:
+
+Folder
+
+What's in it
+
+_START HERE - Instructor Guide.docx
+
+This document.
+
+_Reference/
+
+Fingering charts, hand position sheet, bagpipe diagram, the Seven Habits handout, Goal Setting worksheet, Practice Log, history. Use throughout.
+
+_Syllabi & Assessment/
+
+Every syllabus version (Fall 22, Fall 23, Spring 23, Spring 24), the Scale Rubric, the Final Rubric, and the final exam paperwork.
+
+_Listening Library/
+
+Lament for MacSwan of Roaig — piobaireachd for cultural listening.
+
+Stage 01 through Stage 13
+
+Stage-specific teaching materials.
+
+_Archive/
+
+Non-teaching materials kept for record (tartan proposals, administrative docs, older versions).
+
+
+
+Honor the checkpoints. The most common failure mode in piping pedagogy is letting a student advance on the fingering of a new skill before the previous one is clean. The scale must be clean before grace notes go on it; grace notes must shorten before tunes are attempted. If a student cannot pass a stage's checkpoint, stay there — even if the course calendar suggests moving on. The stages past a checkpoint depend on it.
+
+The guide assumes the student has a working practice chanter. Transition to the full Great Highland Bagpipe is not a stage in this curriculum because the right moment depends on the individual — most students begin pipe work after Stage 7 or 8, once they have a first tune and most fundamental embellishments. Work with the student's instructor to choose the right moment.
+
+
+
+The Teaching Philosophy
+
+This curriculum builds on three ideas that should be visible in every lesson.
+
+1. Grace notes are cuts, not ornaments
+
+On a wind instrument with continuous sound, grace notes are the only way to articulate — they are how pipers separate notes. Teach them from day one as structural, not decorative. A grace note that adds time to the bar is a grace note that is wrong.
+
+2. Tunes are learned in layers, not in full
+
+Every tune in this curriculum has a simplified version, a reduced version, and a full version. Students learn the melody first, then layer ornamentation in passes. This is why Mairi's Wedding has six versions and The Rowan Tree has three. Never hand a student the full arrangement first.
+
+3. Practice is a habit, not an event
+
+Use the Seven Habits of Successful Pipers handout in the first session and revisit it when students plateau. Daily 15–20 minute practice with the practice log filled in will outperform a student who does 2 hours on Sunday and nothing the rest of the week. The Goal Setting worksheet makes practice intentional; the Practice Log makes it visible.
+
+The Seven Habits (summary)
+
+The full handout is in `_Reference/The Seven Habits of Successful Pipers.pdf`. The headlines:
+
+Show up. To practice, to lessons, to gigs — and on time, without excuses.
+
+Practice regularly. Daily, even if only 15 minutes.
+
+Practice effectively. Short-term and long-term goals; fast and slow; exercises and tunes; metronome and recording.
+
+Listen. To other pipers, to recordings, to bandmates. The ear leads the hands.
+
+Seek out help. Instructor, internet, books, peers. Take agency for your own progress.
+
+Put yourself out there. Play in front of others. Gigs, recitals, the kitchen.
+
+Have fun. Play because it's fun. Students who lose this lose everything else.
+
+
+
+Curriculum at a Glance
+
+The thirteen stages, at a glance. Estimated weeks assume the Fall 23 / Spring 24 semester schedule (14-week semesters, 1 hour of class per week plus daily individual practice).
+
+#
+
+Stage
+
+Weeks
+
+Core skill
+
+01
+
+Orientation & Setup
+
+S1 Week 1
+
+Hand position, posture, first sound, goal setting
+
+02
+
+First Notes & Basic Grace Notes
+
+S1 Weeks 1–2
+
+Low G → low A, isolated G/D/E grace notes, combining grace notes
+
+03
+
+Rhythm Reading
+
+S1 Weeks 2–6 (runs in parallel with Stages 2, 4, 5)
+
+Note values, counting, 4/4 and 6/8, dotted and sixteenth notes
+
+04
+
+Building the Scale
+
+S1 Weeks 3–4
+
+Low hand scale → high hand scale → full scale, crossing-noise control
+
+05
+
+Shortening Grace Notes
+
+S1 Weeks 5–6
+
+Grace notes as 'cuts' — minimum duration, on the beat, across 4/4, 6/8, and 16ths
+
+06
+
+Scale with Grace Notes & Strikes
+
+S1 Week 7
+
+Proper grace note on every scale note, G-D-E movement, strikes on E and low A
+
+07
+
+First Tune — Scots Wha Hae
+
+S1 Weeks 9–10
+
+Scale navigation, first full tune, layered arrangement approach
+
+08
+
+D Throws & G Doublings
+
+S1 Weeks 11, 13
+
+D throw (light, then full), G doubling, applied to Scots Wha Hae
+
+09
+
+Grips & Note Changes — Semester 1 Capstone + Semester 2 Bridge
+
+S1 Week 14 / S2 Week 1
+
+Grip movement, note-change fluency, semester transition
+
+10
+
+Second Tune — The Rowan Tree
+
+S2 Weeks 2–3
+
+Second tune, layered arrangement with doublings
+
+11
+
+Third Tune — Mairi's Wedding (Layered Arrangements)
+
+S2 Weeks 4–7
+
+Third tune, progressive ornamentation, band-style arrangement
+
+12
+
+Slow Airs — The Skye Boat Song
+
+S2 Week 8
+
+Slow air expression, phrasing, sustained steady tone
+
+13
+
+Advanced — Taorluaths, Wings & Band Repertoire
+
+S2 Weeks 9–14
+
+Taorluath introduction, advanced tune repertoire, band-ready material
+
+
+
+Suggested Semester Pacing
+
+These two tables map the thirteen stages onto the 14-week semester calendar used in Fall 23 and Spring 24. They are a starting point. If a student is not ready to move on — because their checkpoint from the previous stage has not been passed — stay where you are. The calendar serves the student, not the other way around.
+
+Semester 1 — Practice Chanter Foundations
+
+Week
+
+Stage focus
+
+Homework / listening
+
+1
+
+Stage 1 — Orientation; begin Stage 2 (Exercise 1)
+
+Daily practice started; practice log in use.
+
+2
+
+Stage 2 (Ex. 2 — combining grace notes); Stage 3 (Rhythm Basics #1)
+
+Rhythm 1 exercise.
+
+3
+
+Stage 4 start (low hand scale, Ex. 3); Stage 3 (Rhythm Basics #2)
+
+Rhythm 2 + Ex. 3.
+
+4
+
+Stage 4 (high hand scale, Ex. 4, full scale); bagpipe history reading
+
+Full scale at 60 bpm.
+
+5
+
+Stage 5 start (shortening in 4/4); Stage 3 (Rhythm Basics #3 — 6/8)
+
+Ex. 5 + Rhythm 3.
+
+6
+
+Stage 5 (shortening in 6/8 and 16ths)
+
+Ex. 7, Ex. 8 + Rhythm 4.
+
+7
+
+Stage 6 (G-D-E grace notes; strikes; scale with grace notes)
+
+Ex. 9 + scale with grace notes.
+
+8
+
+Midterm — 1:1 practice chanter check
+
+Review. Bagpipe parts oral check.
+
+9
+
+Stage 7 start (Ex. 10 scale navigation; SWH simplified)
+
+Memorize SWH simplified.
+
+10
+
+Review + listening (Lament for MacSwan)
+
+Listen multiple times; simplified SWH from memory.
+
+11
+
+Stage 8 (D throws, G doublings; apply to SWH)
+
+D throw prep drills daily.
+
+12
+
+Catch-up / Stage 7 continued (SWH reduced)
+
+Clean reduced SWH.
+
+13
+
+Stage 7 + 8 prep for final — full SWH with embellishments
+
+Full SWH in tempo.
+
+14
+
+Stage 9 start (grips intro); S1 final performance
+
+Grip prep; review for final.
+
+
+
+Semester 2 — Tunes, Embellishments & Band Readiness
+
+Week
+
+Stage focus
+
+Homework / listening
+
+1
+
+Re-orient (Week 2 S2 practice log; Week 3 S2 syllabus); Stage 9 review (grips, note changes)
+
+New goals, new practice log.
+
+2
+
+Stage 9 continued; Stage 10 start (Rowan Tree reduced)
+
+Memorize Rowan Tree reduced.
+
+3
+
+Stage 10 continued (Rowan Tree full — F, C, A doublings)
+
+Full Rowan Tree in tempo.
+
+4
+
+Stage 11 start (Mairi's Wedding v1–v2)
+
+Memorize v1.
+
+5
+
+Stage 11 (v3)
+
+Memorize v3.
+
+6
+
+Stage 11 (v4–v5)
+
+v4 in tempo.
+
+7
+
+Stage 11 (v6 + band arrangement)
+
+v6 with band.
+
+8
+
+Stage 12 (Skye Boat v1 → v2)
+
+Listen to SkyeBoat_45bpm audio daily.
+
+9
+
+Stage 13 start (taorluaths from RF; doublings review)
+
+RF #77–78 drills.
+
+10
+
+Stage 13 (Wings reduced)
+
+RF #83–84; Wings reduced.
+
+11
+
+Stage 13 (Wings full; VFS or TWOTW for ensemble)
+
+Wings full.
+
+12
+
+Stage 13 (taorluath continued; band repertoire practice)
+
+Band rehearsal material.
+
+13
+
+Stage 13 final prep — all three tunes with full embellishments
+
+Full-set run-through.
+
+14
+
+S2 final performance — Scots Wha Hae, Rowan Tree, Mairi's Wedding
+
+Performance.
+
+
+
+Stage-by-Stage Guide
+
+The thirteen stages in detail. Each section includes why the stage matters, what the student should be able to do by the end of it, a teaching plan, common pitfalls, a mastery checkpoint, and the files you'll use from that stage's folder.
+
+
+
+Stage 01 — Orientation & Setup
+
+Folder: Stage 01 - Orientation & Setup     Suggested weeks: S1 Week 1     Core skill: Hand position, posture, first sound, goal setting
+
+Why this stage matters
+
+The foundations set here — how the student holds the chanter, how they breathe, and how they approach practice — will shape every stage that follows. A student who rushes past orientation will spend the rest of the semester fighting bad habits.
+
+Learning objectives
+
+By the end of this stage, the student:
+
+Holds the practice chanter with proper hand position (top hand thumb behind, fingers flat and relaxed; bottom hand covering holes fully).
+
+Produces a clean, steady low G for at least 15 seconds without squeaking, chirping, or collapsing embouchure.
+
+Names the main parts of the Great Highland Bagpipe: bag, drones (3), chanter, blowstick, reeds.
+
+Has completed a goal-setting sheet and set up their practice log.
+
+
+
+How to teach it
+
+Begin by demonstrating hand position yourself with the student watching, then have them mirror you — don't let them grip the chanter out of a case without guided placement. Top hand goes on first: thumb behind the back hole, fingers flat across (not curled). Bottom hand follows the same rule. Check wrists aren't collapsed. Have them blow before they try to play — a relaxed, steady stream with no cheek puffing. Their first sound is a low G: all fingers down, sustained. Don't let them move on to another note in the first session; 15–20 minutes of just a steady low G does more than rushing to scales. Walk them through the bagpipe diagram so they know what the full instrument looks like even though they're on a chanter. End the session with the Seven Habits handout, the Goal Setting worksheet, and a practice log — set expectations for 15–20 minutes of daily practice from day one.
+
+Common pitfalls
+
+Collapsed wrists or curled fingers — stop and reset before moving on.
+
+Pinching the chanter too tightly, which creates tension and sore hands.
+
+Over-blowing — the chanter reed doesn't need much air; excess air produces a squeak.
+
+Skipping the Seven Habits conversation. Students who don't understand the practice commitment upfront rarely recover.
+
+
+
+Mastery checkpoint
+
+Do not proceed to the next stage until: Can sustain a clean low G for 15+ seconds, names all five bagpipe parts, has practice log filled in for the week.
+
+Files in this stage
+
+File
+
+What it is / how to use it
+
+Week1packet.pdf
+
+First-day handout (image-based, hand position reference).
+
+
+
+Supporting files from elsewhere
+
+_Reference/handPosition.pdf — printable hand position sheet
+
+_Reference/bagpipeDiagram.pdf — labeled instrument diagram
+
+_Reference/fingering chart.pdf — print and give to student on day 1
+
+_Reference/The Seven Habits of Successful Pipers.pdf — discuss in session 1
+
+_Reference/Goal Setting.docx — fill out together in session 1 or 2
+
+_Reference/Practice Log.xlsx — set up for the whole semester
+
+
+
+Stage 02 — First Notes & Basic Grace Notes
+
+Folder: Stage 02 - First Notes & Basic Grace Notes     Suggested weeks: S1 Weeks 1–2     Core skill: Low G → low A, isolated G/D/E grace notes, combining grace notes
+
+Why this stage matters
+
+The practice chanter produces continuous sound, so there is no way to repeat a note by re-articulating it. Grace notes are how pipers separate notes at all. Introducing them alongside the very first note change (low G to low A) teaches the student that grace notes are built into piping from the ground up — not an ornament added later.
+
+Learning objectives
+
+By the end of this stage, the student:
+
+Moves cleanly between low G and low A with a G grace note.
+
+Executes isolated G, D, and E grace notes onto low A.
+
+Combines G + D and D + E grace notes into low A.
+
+Reads the staff at a slow counted pace.
+
+
+
+How to teach it
+
+Show the student the G grace note in slow motion: the top-hand pinky (G-finger) lifts and replaces quickly while the low A continues. Emphasize it should be nearly inaudible — a click, not a note. Use `beginning exercises.mscz` (Exercise 1) for single-grace-note drills. Once the isolated G grace note is clean, add the D grace note, then the E grace note. Exercise 2 (`beginning exercises 2.mscz`) combines them: G then D, D then E, and finally the G-D-E run in slow motion. Use `lowHand_G.pdf` and `G grace note practice.mscz` for extra repetition. Expect this stage to take two to three lessons — resist the urge to move on before the grace notes are short.
+
+Common pitfalls
+
+Grace notes that are too long — the listener should hear a break, not a separate note.
+
+Missing the grace note entirely (finger doesn't lift).
+
+A 'double bounce' where the finger lifts twice.
+
+Clenched hand during the grace note — the rest of the fingers must stay relaxed.
+
+
+
+Mastery checkpoint
+
+Do not proceed to the next stage until: Clean G grace note from low A to low A at a slow tempo; clean combined G-D and D-E into low A.
+
+Files in this stage
+
+File
+
+What it is / how to use it
+
+beginning exercises.mscz
+
+Exercise 1 — single G/D/E grace notes onto low A.
+
+beginning exercises 2.mscz
+
+Exercise 2 — combining grace notes.
+
+Week 2 exercises.pdf
+
+Supplementary printable practice sheet.
+
+Week2packet.pdf
+
+Week 2 handout including Rhythm Basics #1.
+
+lowHand_G.pdf
+
+Low hand G grace note drill.
+
+G grace note practice.mscz
+
+Additional G grace note repetition.
+
+
+
+Supporting files from elsewhere
+
+_Reference/fingering chart.pdf — now used to find low A and to look up each grace note's home finger
+
+
+
+Stage 03 — Rhythm Reading
+
+Folder: Stage 03 - Rhythm Reading     Suggested weeks: S1 Weeks 2–6 (runs in parallel with Stages 2, 4, 5)     Core skill: Note values, counting, 4/4 and 6/8, dotted and sixteenth notes
+
+Why this stage matters
+
+Many new pipers can finger correctly but cannot read rhythm. Without rhythm literacy, every new tune becomes a rote-memorization task. Running rhythm reading in parallel with the grace-note and scale work keeps it practical — every exercise is a chance to count out loud first, then play.
+
+Learning objectives
+
+By the end of this stage, the student:
+
+Identifies and counts whole, half, quarter, eighth, dotted, and sixteenth notes.
+
+Counts 4/4 aloud (1 & 2 & 3 & 4 &) and 6/8 aloud (1 & uh 2 & uh).
+
+Plays any Rhythm 1–4 exercise with a metronome at an even tempo.
+
+Before attempting a new exercise, counts or claps the rhythm first.
+
+
+
+How to teach it
+
+Introduce `rhythm basics.pdf` during Week 2 alongside Stage 2 — just the handout, used as a reference. Use `rhythm 1.pdf` as the first applied drill: count aloud, clap, then play. In Week 3, move to `rhythm basics 2.pdf` + `rhythm 2.pdf` for eighths, dotted notes, and sixteenths. In Week 5, `rhythm basics 3.pdf` + `rhythm 3.pdf` introduce 6/8 time — emphasize the 'triple feel' of 6/8 and the shared language with Scottish march tradition. Week 6 finishes with `rhythm 4.pdf` drilling sixteenths in context. The rule for the rest of the curriculum: before any student plays a new exercise or tune, they must count or clap the rhythm first. This habit is worth enforcing.
+
+Common pitfalls
+
+Rushing sixteenth notes.
+
+Reading 6/8 as if it were 3/4 (three quarter notes per bar).
+
+Ignoring dots — a dotted quarter in 6/8 is three eighth notes, not one and a half.
+
+Playing before counting — once the tempo is wrong, it's hard to fix.
+
+
+
+Mastery checkpoint
+
+Do not proceed to the next stage until: Student can count and clap an unfamiliar 8-bar passage in 4/4 or 6/8 before playing it, at a metronome-steady tempo.
+
+Files in this stage
+
+File
+
+What it is / how to use it
+
+rhythm basics.pdf
+
+Handout #1 — 4/4, note values.
+
+rhythm 1.pdf
+
+Drill aligned with basics #1.
+
+rhythm basics 2.pdf
+
+Handout #2 — eighths, dotted, sixteenths.
+
+rhythm 2.pdf
+
+Drill aligned with basics #2.
+
+rhythm basics 3.pdf
+
+Handout #3 — 6/8 time.
+
+rhythm 3.pdf
+
+Drill aligned with basics #3 (6/8).
+
+rhythm 4.pdf
+
+Sixteenth-note-focused drill.
+
+
+
+Stage 04 — Building the Scale
+
+Folder: Stage 04 - Building the Scale     Suggested weeks: S1 Weeks 3–4     Core skill: Low hand scale → high hand scale → full scale, crossing-noise control
+
+Why this stage matters
+
+The full bagpipe scale (low G to high A) is the foundation under every tune. Students need evenness, clean note-to-note transitions, and — above all — no crossing noise between D and E (the handover between hands). Assessing the scale rigorously at this stage prevents sloppy habits from calcifying.
+
+Learning objectives
+
+By the end of this stage, the student:
+
+Plays the low hand scale (low G, low A, B, C, D) cleanly, each note sounding fully before the next.
+
+Plays the high hand scale (D, E, F, high G, high A) cleanly.
+
+Plays the full scale up and down at 60 bpm quarter notes, no crossing noise at D→E.
+
+Can describe what causes a D-E crossing noise (high hand fingers not all down when D is played) and how to fix it.
+
+
+
+How to teach it
+
+Begin with `beginning exercises 3.mscz` for the low hand alone — isolate each note transition. Spend time on D specifically; many students play a sharp or fluttering D. In Week 4 introduce `beginning exercises 4.mscz` for the high hand. `scaleExercises.pdf` sequences it: low hand, high hand, crossing-noise drill, then full scale. The crossing-noise drill is where you earn your keep: demonstrate that when moving from D to E, the high hand fingers must already be down before the top hand lifts — if they lift in sequence you get a brief low A or low G slip between them. Use the Scale Rubric (`_Syllabi & Assessment/Scale rubric.docx`) as a formal checkpoint before moving forward.
+
+Common pitfalls
+
+D-E crossing noise (most common failure).
+
+Uneven rhythm — students speed up on easier notes.
+
+Sharp or wavering D (check reed seating and bottom hand coverage).
+
+Pressing too hard, which creates a pinched tone.
+
+
+
+Mastery checkpoint
+
+Do not proceed to the next stage until: Scale Rubric Part 1 passed: clean full scale up and down at 60 bpm, no crossing noise, correct fingering on every note.
+
+Files in this stage
+
+File
+
+What it is / how to use it
+
+beginning exercises 3.mscz
+
+Exercise 3 — Low Hand Scale.
+
+beginning exercises 4.mscz
+
+Exercise 4 — High Hand Scale.
+
+scaleExercises.pdf
+
+Four-part scale drill: low hand, high hand, crossing noise, full scale.
+
+scale exercises.mscz / scale exercises (v2).mscz
+
+Editable source scores.
+
+Week3packet.pdf
+
+Week 3 student handout.
+
+Week4packet.pdf
+
+Week 4 student handout (includes bagpipe history).
+
+
+
+Supporting files from elsewhere
+
+_Syllabi & Assessment/Scale rubric.docx — formal assessment used here
+
+
+
+Stage 05 — Shortening Grace Notes
+
+Folder: Stage 05 - Shortening Grace Notes     Suggested weeks: S1 Weeks 5–6     Core skill: Grace notes as 'cuts' — minimum duration, on the beat, across 4/4, 6/8, and 16ths
+
+Why this stage matters
+
+By this stage the student can execute grace notes and can play the scale. What they can't yet do is execute grace notes cleanly at performance tempo — they stretch, they drift off the beat, they add time to the bar. 'Shortening' is the core pipe-band skill: grace notes are cuts, not ornaments. They have essentially no duration.
+
+Learning objectives
+
+By the end of this stage, the student:
+
+Executes G, D, and E grace notes as cuts (barely audible duration) without adding time to the bar.
+
+Places grace notes on the beat, not before.
+
+Plays shortened grace notes at 4/4, 6/8, and 16th-note densities from the corresponding exercises.
+
+Names the distinction between a 'grace note' (cut) and a 'note' (which has duration).
+
+
+
+How to teach it
+
+Open with the `grace notes (cuts).pdf` explainer — have the student read it or walk through it together. Then move through the three exercises in order: `beginning exercises 5.mscz` (4/4), `beginning exercises 7.mscz` (6/8), and `beginning exercises 8.mscz` (16ths). (`beginning exercises 6.pdf` is a transitional sheet from the original Fall 23 run — use it if a student needs more time between 4/4 and 6/8.) With the metronome on, have the student count 'one &' while the grace note sits on the downbeat. If the grace note spills into the space between beats, it's too long. A common teaching image: the grace note is the click of a camera shutter — the 'note' is the photograph.
+
+Common pitfalls
+
+Grace notes that lengthen the bar — the main note gets short, the beat drifts.
+
+Grace notes played before the beat (early) — sounds like a run-up.
+
+Crushed grace notes (two fingers moving instead of one).
+
+Inconsistent short/long — drop the tempo until each is consistent before speeding up.
+
+
+
+Mastery checkpoint
+
+Do not proceed to the next stage until: Even 16th notes at 60–80 bpm with clean, short, on-the-beat grace notes. Student articulates the 'cut, not note' concept unprompted.
+
+Files in this stage
+
+File
+
+What it is / how to use it
+
+grace notes (cuts).pdf
+
+Explainer handout — read this first.
+
+beginning exercises 5.mscz
+
+Exercise 5 — Shortening in 4/4.
+
+beginning exercises 6.pdf
+
+Optional transitional sheet.
+
+beginning exercises 7.mscz
+
+Exercise 7 — Shortening in 6/8.
+
+beginning exercises 8.mscz
+
+Exercise 8 — Shortening in 16ths.
+
+Week5packet.pdf
+
+Week 5 handout (Rhythm Basics #3 + Shortening 6/8).
+
+Week6packet.pdf
+
+Week 6 handout (Rhythm #4 + Shortening 16ths).
+
+
+
+Stage 06 — Scale with Grace Notes & Strikes
+
+Folder: Stage 06 - Scale w Grace Notes & Strikes     Suggested weeks: S1 Week 7     Core skill: Proper grace note on every scale note, G-D-E movement, strikes on E and low A
+
+Why this stage matters
+
+Now the student has grace-note technique and scale fluency. This stage combines them: each note of the scale gets its home grace note (G grace note on low A, low G, and D; D grace note on B and C; etc.). They also meet the G-D-E pattern (a three-grace-note ornament that appears everywhere in light music) and their first strikes.
+
+Learning objectives
+
+By the end of this stage, the student:
+
+Plays the full scale with the correct grace note on every note, at an even tempo with a metronome.
+
+Executes a clean G-D-E movement.
+
+Executes a clean strike on E and a clean strike on low A.
+
+Reads grace-note notation in a score and knows which finger makes each one.
+
+
+
+How to teach it
+
+Start with `beginning exercises 9.mscz` (G-D-E grace notes) and drill it with the metronome — this movement is the building block for almost every ornament to come. Introduce the E strike and low A strike using `G-D-E and strike.mscz` / `G-D-E_strike.pdf`. A strike is a quick down-up of a lower finger while the note keeps sounding — it's the inverse motion of a grace note. Then move to `Scale w grace notes.pdf` and `scale with high G.mscz`, which walk the grace-note-per-note scale up and down. The Scale Rubric Part 2 assesses this (`_Syllabi & Assessment/Scale rubric.docx`) — use it.
+
+Common pitfalls
+
+Using the wrong home grace note for a given note (e.g., G grace note on C — there isn't one).
+
+Grace notes early instead of on the beat.
+
+Strike sounds like a full second note (it should be a tap).
+
+Unevenness in the G-D-E run — the three grace notes must be equal.
+
+
+
+Mastery checkpoint
+
+Do not proceed to the next stage until: Scale Rubric Part 2 passed: full scale with correct grace notes on every note, even tempo, grace notes on the beat, evenness within G-D-E runs.
+
+Files in this stage
+
+File
+
+What it is / how to use it
+
+beginning exercises 9.mscz
+
+Exercise 9 — G-D-E grace notes.
+
+G-D-E and strike.mscz
+
+G-D-E plus E strike and low A strike.
+
+Scale w grace notes.pdf
+
+Full scale with every grace note in place.
+
+scale with high G.mscz / scale_highG.pdf
+
+Extends to high G and high A grace notes.
+
+Week7packet.pdf
+
+Week 7 handout (grace notes explainer + G-D-E exercise).
+
+
+
+Supporting files from elsewhere
+
+_Syllabi & Assessment/Scale rubric.docx — Part 2 assessment used here
+
+
+
+Stage 07 — First Tune — Scots Wha Hae
+
+Folder: Stage 07 - First Tune (Scots Wha Hae)     Suggested weeks: S1 Weeks 9–10     Core skill: Scale navigation, first full tune, layered arrangement approach
+
+Why this stage matters
+
+Scots Wha Hae is the ideal first tune: the melody is mostly scalar (so scale navigation drills transfer directly), the Robert Burns text gives cultural context, and the three-version arrangement (simplified → reduced → full) lets students experience progression without learning three different tunes. Learning a tune with cultural meaning early also anchors the work to something larger.
+
+Learning objectives
+
+By the end of this stage, the student:
+
+Plays Scots Wha Hae (simplified) from memory, in tempo.
+
+Progresses to the reduced arrangement (some grace notes) cleanly.
+
+Can describe who Robert Burns was and what Bannockburn was (from the info sheet).
+
+Uses the Scale Navigation exercise (Exercise 10) as a warm-up.
+
+
+
+How to teach it
+
+Begin with `beginning exercises 10.mscz` (Scale Navigation) to drill movement between non-adjacent scale notes — this is the exact skill Scots Wha Hae requires. Then hand the student `Scots Wha Hae (simplified).pdf` — melody only, no ornaments. Spend one or two lessons on clean melodic playing from memory before adding anything. Move to `Scots Wha Hae (reduced).pdf` next, which adds light grace notes. The full `Scots Wha Hae.pdf` will be revisited in Stage 8 after D throws and G doublings are in place. Use the `ScotsWhaHae info sheet.pdf` for the Burns/Bannockburn context — students retain tunes better when they know the story. Week 10 includes a listening component (Lament for MacSwan, in `_Listening Library`) — play the recording (or find one online) so they hear piobaireachd before they meet it on the final.
+
+Common pitfalls
+
+Rushing the pickup notes.
+
+Dropping into unmetered 'tour of notes' — enforce the metronome.
+
+Memorizing sloppy fingering before it's clean — fix notes before allowing memorization.
+
+Ignoring the cultural context — don't skip the info sheet.
+
+
+
+Mastery checkpoint
+
+Do not proceed to the next stage until: Scots Wha Hae (simplified) from memory at a steady tempo; reduced version reading cleanly with grace notes.
+
+Files in this stage
+
+File
+
+What it is / how to use it
+
+beginning exercises 10.mscz
+
+Exercise 10 — Scale Navigation.
+
+Scots Wha Hae (simplified).pdf
+
+Melody only — start here.
+
+Scots Wha Hae (reduced).pdf
+
+Adds light grace notes.
+
+Scots Wha Hae.pdf
+
+Full version — return to this in Stage 8.
+
+ScotsWhaHae info sheet.pdf
+
+Burns / Bannockburn context — give to student.
+
+ScotsWhaHae info sheet 2.pdf
+
+Second version of the info sheet.
+
+Week9packet.pdf
+
+Week 9 handout (SWH annotated + Burns lyrics).
+
+Week10packet.pdf
+
+Week 10 handout (Lament for MacSwan for listening).
+
+
+
+Supporting files from elsewhere
+
+_Listening Library/LamentMacSwan.pdf — introduce this week for piobaireachd listening
+
+
+
+Stage 08 — D Throws & G Doublings
+
+Folder: Stage 08 - D Throws & G Doublings     Suggested weeks: S1 Weeks 11, 13     Core skill: D throw (light, then full), G doubling, applied to Scots Wha Hae
+
+Why this stage matters
+
+Scots Wha Hae in its full arrangement calls for a D throw and a G doubling. These are two of the most common embellishments in all of piping, and they need dedicated drilling before they work inside a tune. Introducing them here lets students feel the difference between the reduced and full arrangements of the same melody.
+
+Learning objectives
+
+By the end of this stage, the student:
+
+Executes a clean D throw from low A, landing on the beat.
+
+Executes a G doubling cleanly.
+
+Plays Scots Wha Hae with embellishments placed correctly (D throw landing 'on the click').
+
+Recognizes a D throw and a G doubling in notation.
+
+
+
+How to teach it
+
+Work through the D throw prep sequence in order: `D throw prep.mscz` (light throw — two grace notes), `D throw prep 2.mscz`, then `D throw prep (revised).mscz` (the current preferred version). Use `DThrowPrep.mp3` and `DThrowPrep2.mp3` so the student hears the correct timing at slow tempo — have them play along. Only after the prep is clean, move to `D throws.mscz` for the full movement. Drill G doublings using `CdoublingRF.pdf` as reference (the C doubling sheet explains the doubling motion generally). Once both are clean in isolation, return to `Scots Wha Hae.pdf` (full) in Stage 7's folder — the Week 13 packet marks the exact placements. Emphasize that the D throw and G doubling must land on the beat, not precede it.
+
+Common pitfalls
+
+Mushy or crushed D throw (grace notes too close together).
+
+D throw landing before the beat rather than on it.
+
+Hand collapse during the throw — keep bottom-hand fingers planted.
+
+G doubling rolled instead of clean (two distinct grace notes).
+
+
+
+Mastery checkpoint
+
+Do not proceed to the next stage until: Clean D throw and G doubling in isolation at a metronome tempo, and clean D throw and G doubling placed correctly inside Scots Wha Hae.
+
+Files in this stage
+
+File
+
+What it is / how to use it
+
+D throw prep.mscz
+
+Light D throw (two grace notes).
+
+D throw prep 2.mscz
+
+Second prep version.
+
+D throw prep (revised).mscz / .pdf
+
+Preferred prep version — use this.
+
+DThrowPrep.mp3 / DThrowPrep2.mp3
+
+Slow-tempo audio for play-along.
+
+D throws.mscz / .pdf
+
+Full D throw.
+
+CdoublingRF.pdf
+
+C doubling reference — applicable pattern for G doubling.
+
+Week13packet.pdf
+
+Week 13 handout (annotated SWH with embellishment placements).
+
+
+
+Stage 09 — Grips & Note Changes — Semester 1 Capstone + Semester 2 Bridge
+
+Folder: Stage 09 - Grips & Note Changes (S1 Capstone + S2 Bridge)     Suggested weeks: S1 Week 14 / S2 Week 1     Core skill: Grip movement, note-change fluency, semester transition
+
+Why this stage matters
+
+Grips are the next embellishment family after throws and doublings — the Week 14 introduction gives students something to work on over the winter break and a head start on Semester 2. Note Changes is a fluency drill that prepares the hand for Semester 2 repertoire. This stage also serves as the formal transition: the S2 practice log and syllabus live here.
+
+Learning objectives
+
+By the end of this stage, the student:
+
+Executes the grip prep (light grip) cleanly.
+
+Executes a full grip on low A.
+
+Plays the Note Change exercise fluidly across all note pairs.
+
+Has set new goals and a new practice log for Semester 2.
+
+
+
+How to teach it
+
+Introduce `grips prep.mscz` (Grips Exercise with a parenthetical D variant) — a light grip is two grace notes on low G into the held note. Once clean, move to the full grip. The grip is a foundation for rodins, taorluaths, and birls later; it's worth spending time. Use `note changes.mscz` as a warm-up drill — it moves through every adjacent crossing and tests fluency. At the start of Semester 2, use `Week2(S2)packet.pdf` (the practice log / weekly goal sheet) to establish new expectations. `Week3(S2)packet.pdf` reproduces the Spring syllabus — walk through the new expectations (McGillivray's Rhythmic Fingerwork textbook, pipes transition, more tunes).
+
+Common pitfalls
+
+Grip movement collapses into a throw-like motion.
+
+Skipping the grip prep and going straight to full — almost always produces a muddy grip.
+
+Taking too long a break between S1 and S2 without practice — the practice log check-ins matter most here.
+
+
+
+Mastery checkpoint
+
+Do not proceed to the next stage until: Clean low A grip; Note Change exercise played cleanly at tempo across all crossings.
+
+Files in this stage
+
+File
+
+What it is / how to use it
+
+grips prep.mscz / .pdf
+
+Grips exercise (light grip variant).
+
+Week14packet.pdf
+
+Week 14 handout (Grips exercise).
+
+note changes.mscz / noteChanges.pdf
+
+Note change fluency drill.
+
+Week2(S2)packet.pdf
+
+Semester 2 practice log / weekly goal sheet.
+
+Week3(S2)packet.pdf
+
+Semester 2 syllabus re-orientation handout.
+
+
+
+Stage 10 — Second Tune — The Rowan Tree
+
+Folder: Stage 10 - Semester 2 - Rowan Tree     Suggested weeks: S2 Weeks 2–3     Core skill: Second tune, layered arrangement with doublings
+
+Why this stage matters
+
+The Rowan Tree is a classic 3/4 slow march and an excellent second tune: it introduces a triple-meter feel (different from the 4/4 Scots Wha Hae), it has a memorable lyrical melody, and the reduced version keeps the student in familiar technical territory while the full version adds F, C, and A doublings. The score file includes three versions (reduced, 'clapping' for rhythm work, and full) in one place.
+
+Learning objectives
+
+By the end of this stage, the student:
+
+Plays Rowan Tree (reduced) from memory.
+
+Adds F, C, and A doublings to reach the full arrangement.
+
+Counts and phrases a 3/4 slow march (different from 4/4 Scots Wha Hae).
+
+
+
+How to teach it
+
+Open `Rowantree.mscz` — the score has three internal sections: full, 'clapping' (for rhythm-only drilling), and reduced. Start with the reduced version. Have the student learn the melody first from the reduced sheet; once memorized in tempo, move to the full version and add doublings note by note. The 'clapping' version is useful if the student loses the pulse — have them clap through the rhythm without playing.
+
+Common pitfalls
+
+Treating 3/4 like 4/4 — the emphasis is different (ONE two three).
+
+Trying to jump to the full arrangement without memorizing reduced first.
+
+Doublings lengthening the beat — same shortening rule as grace notes.
+
+
+
+Mastery checkpoint
+
+Do not proceed to the next stage until: Rowan Tree reduced from memory in tempo; full version reading cleanly with doublings on F, C, A.
+
+Files in this stage
+
+File
+
+What it is / how to use it
+
+Rowantree.mscz
+
+Score containing reduced, clapping, and full versions.
+
+Rowantree-Score_and_Parts.pdf
+
+Printable PDF with all versions.
+
+
+
+Stage 11 — Third Tune — Mairi's Wedding (Layered Arrangements)
+
+Folder: Stage 11 - Semester 2 - Mairi's Wedding     Suggested weeks: S2 Weeks 4–7     Core skill: Third tune, progressive ornamentation, band-style arrangement
+
+Why this stage matters
+
+Mairi's Wedding is the deepest-layered tune in the curriculum. The folder contains roughly a dozen progressive arrangements (v1 through v6, plus band, marked, and lyrics versions). This is the tune where students experience, explicitly, the principle that underlies all three tunes: the melody is learned first, ornaments are added one layer at a time, and the final performance version is the accumulation of every skill they've built. Because it's a familiar 6/8 march, students almost always pick up the melody quickly — save your teaching energy for the ornament layers.
+
+Learning objectives
+
+By the end of this stage, the student:
+
+Plays Mairi's Wedding v1 (simplest) from memory.
+
+Progresses through v2, v3, v4, v5, v6 — each adds ornamentation.
+
+Plays the band arrangement cleanly in an ensemble setting.
+
+Uses MairisWedding_marked.pdf to understand WHERE ornaments are placed and why.
+
+
+
+How to teach it
+
+Start with `MairisWeddingv1.mscz` — simplest arrangement, melody only. If the student is struggling with the melody, `MairisWeddingv1(lyrics).mscz` has the words, which many students find helps them internalize the tune. Have the student listen to `MairisWedding1.mp3` to hear a reference recording. Progress one version at a time: v1 → v2 → v3 → v4 → v5 → v6. Each adds ornamentation that should already be in their technique bank (grace notes, throws, doublings, grips). `MairisWedding_marked.pdf` is your teacher's reference — annotations show ornament placements. The '(band)' and '(final)' versions are for when the student joins the full band arrangement. There is also a v13 in the folder — it is an alternate high-ornament version; use at your discretion.
+
+Common pitfalls
+
+Jumping too far ahead in versions — go one step at a time.
+
+Ornaments adding time to the bar — same shortening rule.
+
+Memorizing early ornaments that won't appear in the final arrangement — compare v1 and v6 side by side.
+
+Treating 6/8 like 3/4.
+
+
+
+Mastery checkpoint
+
+Do not proceed to the next stage until: Mairi's Wedding v3 from memory in tempo; v5 or v6 reading cleanly with the band arrangement.
+
+Files in this stage
+
+File
+
+What it is / how to use it
+
+MairisWeddingv1.mscz
+
+Simplest arrangement — start here.
+
+MairisWeddingv1(lyrics).mscz
+
+v1 with lyrics for singing through.
+
+MairisWeddingv2.mscz / v2.pdf
+
+First ornamentation layer.
+
+MairisWeddingv3.mscz / v3.pdf
+
+Second layer.
+
+MairisWeddingv4.mscz / v4.pdf + Mairi's Weddingv4.pdf
+
+Third layer.
+
+MairisWeddingv5.mscz + Mairi's Weddingv5.pdf
+
+Fourth layer.
+
+MairisWeddingv6.mscz + Mairi's Weddingv6.pdf
+
+Fifth layer — heavily ornamented.
+
+MairisWeddingv13.mscz
+
+Alternate high-ornament version.
+
+MairisWedding(band).mscz + Mairi's Wedding (band).pdf
+
+Band ensemble arrangement.
+
+MairisWedding(final).mscz
+
+Final performance version.
+
+MairisWedding_marked.pdf
+
+Instructor reference with ornament placements annotated.
+
+MairisWedding1.mp3
+
+Reference recording.
+
+MairisWedding1.pdf
+
+Reference sheet music.
+
+
+
+Stage 12 — Slow Airs — The Skye Boat Song
+
+Folder: Stage 12 - Slow Airs - Skye Boat Song     Suggested weeks: S2 Week 8     Core skill: Slow air expression, phrasing, sustained steady tone
+
+Why this stage matters
+
+Slow airs test something different from marches: evenness of tone, phrasing, long breath lines. After the technical intensity of Mairi's Wedding, a slow air is a chance for the student to focus on musicality — what makes the bagpipe sing. The Skye Boat Song is well-known, emotionally accessible, and has a simple melody that rewards attention to phrasing.
+
+Learning objectives
+
+By the end of this stage, the student:
+
+Plays Skye Boat v1 (melody only) from memory with even tone.
+
+Adds ornaments in v2 without disrupting phrasing.
+
+Holds long notes steady — drone tone is clear under the melody.
+
+Phrases musically (tension and release across phrases, not note by note).
+
+
+
+How to teach it
+
+Have the student listen to `SkyeBoat_45bpm.m4a` first — this is the slow practice tempo and is the tempo at which the tune actually lives; bagpipe slow airs are slower than most beginners expect. Listen to `skyeboat1.mp3` for a reference version. Begin with `The_Skye_Boat_Song.mscz` — v1 melody only. Focus on long, even tones; this is the opposite of the tight cuts emphasized in Stage 5. Students who have been drilled on shortened grace notes sometimes play slow airs too clipped — coach them to let the note fully sing before lifting. Move to v2 (`The_Skye_Boat_Song v2.mscz`) only after v1 phrases are musical. Don't rush this stage even if the ornament list is small.
+
+Common pitfalls
+
+Playing too fast — most beginners overshoot by 30–50%.
+
+Clipped notes — the habit from Stage 5 doesn't transfer to slow airs.
+
+Rushing through rests — rests are phrasing, not gaps.
+
+Ignoring the drone — evenness of drone tone is half the sound.
+
+
+
+Mastery checkpoint
+
+Do not proceed to the next stage until: Skye Boat v2 from memory, at correct slow tempo, with even phrasing and steady drone.
+
+Files in this stage
+
+File
+
+What it is / how to use it
+
+The_Skye_Boat_Song.mscz
+
+v1 — melody only.
+
+The_Skye_Boat_Song v2.mscz / v2.pdf
+
+v2 — with ornaments.
+
+SkyeBoat1.pdf
+
+Printable sheet.
+
+skyeboat1.mp3
+
+Reference recording.
+
+SkyeBoat_45bpm.m4a
+
+Slow-tempo practice audio (45 bpm).
+
+
+
+Stage 13 — Advanced — Taorluaths, Wings & Band Repertoire
+
+Folder: Stage 13 - Advanced - Taorluaths, Wings & Extras     Suggested weeks: S2 Weeks 9–14     Core skill: Taorluath introduction, advanced tune repertoire, band-ready material
+
+Why this stage matters
+
+The final stage introduces taorluaths (the next embellishment family after grips) using the McGillivray Rhythmic Fingerwork book (RF.pdf) as reference. It also brings in advanced and band-specific repertoire: Wings (composed by W.J. Newstead), VFS / Go, Vandals, Go (a University of Idaho fight song arrangement), TWOTW (with a harmony part for ensemble), and I Am a Young Man That Lived With My Mother. This stage is performance-oriented and band-facing — by the end, students can play a full set with the band.
+
+Learning objectives
+
+By the end of this stage, the student:
+
+Executes a basic taorluath from the RF #77, #78, #83, #84 sequence.
+
+Plays Wings (reduced), then Wings, at tempo.
+
+Can perform one band repertoire tune (VFS, TWOTW, or Young Man) for an ensemble.
+
+Ready for a band audition or first gig.
+
+
+
+How to teach it
+
+Introduce taorluaths through the Rhythmic Fingerwork exercises (`RF.pdf` pages 77–84). Drill slowly — taorluaths have more finger motion than any movement so far. Start Wings with `Wings (reduced).mscz` — the reduced version cuts most of the ornamentation. Move to full `Wings.pdf` only once the reduced is clean. For band rehearsal repertoire, use `VFS` (fight song — useful for game-day performances), `TWOTW` with `TWOTW - harmony.mscz` for harmony part (useful for ensemble work), and `YoungMan(revised).mscz` for a sixth tune option. This stage is less structured than the earlier stages — it should be tailored to student goals and upcoming band performances.
+
+Common pitfalls
+
+Rushing taorluaths — the motion is complex and needs slow drilling for weeks.
+
+Going to full Wings before reduced is secure.
+
+Neglecting ensemble playing — students who only practice solo struggle in band settings.
+
+
+
+Mastery checkpoint
+
+Do not proceed to the next stage until: Basic taorluath from the RF sequence at slow tempo; Wings (reduced) from memory at tempo; one band tune ready for ensemble.
+
+Files in this stage
+
+File
+
+What it is / how to use it
+
+RF.pdf
+
+McGillivray's Rhythmic Fingerwork — use pages 77–84 for taorluaths.
+
+Wings (reduced).mscz / .pdf
+
+Reduced Wings — start here.
+
+Wings.pdf
+
+Full Wings.
+
+VFS.mscz / .pdf
+
+Go, Vandals, Go — University of Idaho fight song.
+
+TWOTW.mscz
+
+Melody part.
+
+TWOTW - harmony.mscz
+
+Harmony part for ensemble.
+
+YoungMan.pdf
+
+I Am a Young Man That Lived With My Mother — P/M Willie Ross arrangement.
+
+YoungMan(revised).mscz
+
+Revised source file.
+
+
+
+Assessment & Rubrics
+
+Two formal rubrics are in `_Syllabi & Assessment/`. Use them as written; they have been refined across several semesters of teaching.
+
+Scale Rubric — Scale rubric.docx / ScaleRubric.pdf
+
+A two-part, 100-point rubric used to gate entry from Stages 4 and 6 into later stages.
+
+Part 1 — Full Scale (50 pts) — assessed after Stage 4
+
+Part 2 — Full Scale with Grace Notes (50 pts) — assessed after Stage 6
+
+Correct fingering (17) + notes sounding properly (17) + evenness with metronome (10) + no D-E crossing noise (6).
+
+Correct fingering (17) + evenness (10) + grace notes before the beat (15) + grace-note evenness (8).
+
+
+
+Final Rubric — Fall23 final grading rubric.pdf / .xlsx
+
+A 25-point competency rubric used for the Semester 1 final. Each of five dimensions is scored 0 (struggling), 1 (several issues), or 2 (confident). Dimensions:
+
+Scale with grace notes — hand position, fingering, tempo, clean grace notes (8 pts max)
+
+G-D-E grace notes (8 pts max)
+
+D Throws — hand position, fingering, clean grace notes (6 pts max)
+
+Scots Wha Hae — performance in tempo (8 pts max)
+
+Piobaireachd — brief oral definition (2 pts max)
+
+
+
+A passing student demonstrates confidence across all dimensions. Scores of 0 in any dimension indicate a stage wasn't secured before moving forward — note which stage and build remediation into Semester 2.
+
+
+
+Reference Materials (_Reference/)
+
+These files are used throughout the curriculum. Print or distribute as needed.
+
+File
+
+Purpose
+
+The Seven Habits of Successful Pipers.pdf
+
+First-session handout on practice discipline.
+
+Goal Setting.docx
+
+Worksheet used in the first few sessions to set tune, technique, and listening goals.
+
+Practice Log.xlsx / PracticeLog.pdf
+
+Weekly practice tracking sheet. Start immediately; check weekly.
+
+bagpipeDiagram.pdf
+
+Labeled diagram of the Great Highland Bagpipe — use in Stage 1.
+
+fingering chart.pdf
+
+Full chanter fingering chart — print for every student.
+
+fingerings.pdf / .png / .svg / _graceNotes.svg
+
+Alternate fingering references in multiple formats.
+
+handPosition.pdf
+
+Hand position reference — Stage 1.
+
+briefHistory.pdf
+
+One-page history timeline — Stage 4 Week 4.
+
+looseHistory.docx
+
+Additional history notes.
+
+blank.pdf
+
+Blank staff paper for students to write out exercises.
+
+MUSA365-Semester1-handouts.pdf
+
+Compiled packet of all Semester 1 handouts — print-ready backup.
+
+
+
+Listening Library (_Listening Library/)
+
+The Lament for MacSwan of Roaig by Patrick Mor MacCrimmon is the one piobaireachd score in the curriculum (`LamentMacSwan.pdf`). It's used in Stage 7 (Week 10 in the default pacing) for listening, not playing — students should hear a piobaireachd performance before the Semester 1 final, which asks them to briefly define piobaireachd.
+
+Beyond this score, work with students to build a personal listening library: recordings of the tunes in this curriculum (Mairi's Wedding, Scots Wha Hae, Skye Boat Song, Rowan Tree, Wings, Young Man), examples of each of the tune types covered in Semester 2 (marches in 3/4, 4/4, 2/4; jigs; 6/8 marches; piobaireachd; MSRs), and contemporary players like Gordon Duncan. Listening is the Seven Habits rule that gets skipped most easily and matters most for long-term progress.
+
+Getting from Chanter to Pipes
+
+The transition from practice chanter to full Great Highland Bagpipe is not a stage in this curriculum. It depends on the individual student: their technique, their lung capacity, whether a set of pipes is available to them, and whether they can practice both chanter and pipes with enough time. The decision is made between the student and their instructor, typically somewhere between Stage 7 and Stage 9.
+
+Once on the pipes, students will revisit earlier stages — scale, grace notes, first tune — on the new instrument. The practice chanter work is not done; it remains the primary place to learn new material throughout a piper's career. The pipes are where material is performed.
+
+
+
+Appendix — Stage Folder Quick Reference
+
+A compact map of the folder structure for quick navigation.
+
+#
+
+Stage folder
+
+Primary content
+
+01
+
+Stage 01 - Orientation & Setup
+
+Week1packet.pdf
+
+02
+
+Stage 02 - First Notes & Basic Grace Notes
+
+beginning exercises.mscz; beginning exercises 2.mscz; Week 2 exercises.pdf; …
+
+03
+
+Stage 03 - Rhythm Reading
+
+rhythm basics.pdf; rhythm 1.pdf; rhythm basics 2.pdf; …
+
+04
+
+Stage 04 - Building the Scale
+
+beginning exercises 3.mscz; beginning exercises 4.mscz; scaleExercises.pdf; …
+
+05
+
+Stage 05 - Shortening Grace Notes
+
+grace notes (cuts).pdf; beginning exercises 5.mscz; beginning exercises 6.pdf; …
+
+06
+
+Stage 06 - Scale w Grace Notes & Strikes
+
+beginning exercises 9.mscz; G-D-E and strike.mscz; Scale w grace notes.pdf; …
+
+07
+
+Stage 07 - First Tune (Scots Wha Hae)
+
+beginning exercises 10.mscz; Scots Wha Hae (simplified).pdf; Scots Wha Hae (reduced).pdf; …
+
+08
+
+Stage 08 - D Throws & G Doublings
+
+D throw prep.mscz; D throw prep 2.mscz; D throw prep (revised).mscz / .pdf; …
+
+09
+
+Stage 09 - Grips & Note Changes (S1 Capstone + S2 Bridge)
+
+grips prep.mscz / .pdf; Week14packet.pdf; note changes.mscz / noteChanges.pdf; …
+
+10
+
+Stage 10 - Semester 2 - Rowan Tree
+
+Rowantree.mscz; Rowantree-Score_and_Parts.pdf
+
+11
+
+Stage 11 - Semester 2 - Mairi's Wedding
+
+MairisWeddingv1.mscz; MairisWeddingv1(lyrics).mscz; MairisWeddingv2.mscz / v2.pdf; …
+
+12
+
+Stage 12 - Slow Airs - Skye Boat Song
+
+The_Skye_Boat_Song.mscz; The_Skye_Boat_Song v2.mscz / v2.pdf; SkyeBoat1.pdf; …
+
+13
+
+Stage 13 - Advanced - Taorluaths, Wings & Extras
+
+RF.pdf; Wings (reduced).mscz / .pdf; Wings.pdf; …
+

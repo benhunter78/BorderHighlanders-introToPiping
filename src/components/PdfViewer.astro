@@ -1,0 +1,24 @@
+---
+interface Props {
+  src: string;
+  title: string;
+  height?: string;
+}
+const { src, title, height = '820px' } = Astro.props;
+---
+<div class="card overflow-hidden">
+  <div class="flex items-center justify-between px-4 py-2 bg-tartan-100 border-b border-tartan-200">
+    <p class="font-medium text-tartan-800">{title}</p>
+    <div class="flex gap-2">
+      <a class="btn-ghost text-sm" href={src} target="_blank" rel="noopener">Open in new tab</a>
+      <a class="btn-ghost text-sm" href={src} download>Download</a>
+    </div>
+  </div>
+  <iframe
+    src={src}
+    title={title}
+    class="w-full block bg-white"
+    style={`height: ${height};`}
+    loading="lazy"
+  ></iframe>
+</div>

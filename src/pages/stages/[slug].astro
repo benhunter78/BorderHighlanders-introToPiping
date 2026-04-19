@@ -1,0 +1,108 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import HandoutList from '../../components/HandoutList.astro';
+import PdfViewer from '../../components/PdfViewer.astro';
+import stages, { getHandouts } from '../../data/stages.ts';
+
+export async function getStaticPaths() {
+  return stages.map((stage) => ({ params: { slug: stage.slug }, props: { stage } }));
+}
+
+const { stage } = Astro.props;
+const handouts = getHandouts(stage.slug);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+const firstPdf = handouts.find((h) => h.ext === 'pdf');
+const prev = stages[stages.findIndex((s) => s.slug === stage.slug) - 1];
+const next = stages[stages.findIndex((s) => s.slug === stage.slug) + 1];
+
+const resolveRef = (href: string) => (href.startsWith('http') ? href : `${base}/${href}`);
+---
+<BaseLayout title={`Stage ${stage.number} — ${stage.title}`}>
+  <section class="bg-tartan-800 text-tartan-50">
+    <div class="max-w-5xl mx-auto px-4 py-10">
+      <a href={`${base}/stages`} class="text-tartan-200 text-sm hover:text-white">← All stages</a>
+      <p class="uppercase tracking-widest text-tartan-200 text-xs mt-4">Stage {stage.number} · Semester {stage.semester} · {stage.weeks}</p>
+      <h1 class="mt-1 text-3xl sm:text-4xl font-display font-semibold text-white">{stage.title}</h1>
+      <p class="mt-3 text-tartan-100 max-w-3xl">{stage.coreSkill}</p>
+    </div>
+  </section>
+
+  <article class="max-w-5xl mx-auto px-4 py-10 space-y-10">
+    <section>
+      <h2 class="text-2xl font-display font-semibold text-tartan-900">Why this stage matters</h2>
+      <p class="mt-3 text-tartan-800 leading-relaxed">{stage.why}</p>
+    </section>
+
+    <section class="grid md:grid-cols-2 gap-6">
+      <div class="card p-5">
+        <h2 class="text-xl font-display font-semibold text-tartan-900">Learning objectives</h2>
+        <ul class="mt-3 space-y-2 text-tartan-800 list-disc list-outside pl-5">
+          {stage.objectives.map((o) => <li>{o}</li>)}
+        </ul>
+      </div>
+      <div class="card p-5 border-tartan-400 bg-tartan-100/50">
+        <h2 class="text-xl font-display font-semibold text-tartan-900">Mastery checkpoint</h2>
+        <p class="mt-3 text-tartan-800">
+          <span class="uppercase tracking-wider text-xs text-tartan-600">Do not proceed until</span><br />
+          {stage.checkpoint}
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-display font-semibold text-tartan-900">How to teach it</h2>
+      <p class="mt-3 text-tartan-800 leading-relaxed whitespace-pre-line">{stage.teachingPlan}</p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-display font-semibold text-tartan-900">Common pitfalls</h2>
+      <ul class="mt-3 space-y-2 text-tartan-800 list-disc list-outside pl-5">
+        {stage.pitfalls.map((p) => <li>{p}</li>)}
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-display font-semibold text-tartan-900">Handouts & exercises</h2>
+      <p class="text-sm text-tartan-600 mt-1">Click to open in the browser or download.</p>
+      {handouts.length === 0 ? (
+        <p class="mt-4 text-tartan-600">No digital handouts for this stage yet.</p>
+      ) : (
+        <div class="mt-4">
+          <HandoutList handouts={handouts} basePath={`handouts/${stage.slug}`} />
+        </div>
+      )}
+    </section>
+
+    {firstPdf && (
+      <section>
+        <h2 class="text-2xl font-display font-semibold text-tartan-900 mb-3">Preview: {firstPdf.label ?? firstPdf.original}</h2>
+        <PdfViewer src={`${base}/handouts/${stage.slug}/${firstPdf.file}`} title={firstPdf.label ?? firstPdf.original} />
+      </section>
+    )}
+
+    {stage.supportingRefs && stage.supportingRefs.length > 0 && (
+      <section>
+        <h2 class="text-2xl font-display font-semibold text-tartan-900">Supporting files from elsewhere</h2>
+        <ul class="mt-3 space-y-1.5 text-tartan-800 list-disc list-outside pl-5">
+          {stage.supportingRefs.map((r) => (
+            <li><a class="text-heather-700 hover:text-heather-500" href={resolveRef(r.href)}>{r.label}</a></li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <nav class="flex flex-wrap justify-between gap-4 pt-6 border-t border-tartan-200">
+      {prev ? (
+        <a href={`${base}/stages/${prev.slug}`} class="btn-ghost">
+          ← Stage {prev.number} · {prev.title}
+        </a>
+      ) : <span />}
+      {next ? (
+        <a href={`${base}/stages/${next.slug}`} class="btn">
+          Stage {next.number} · {next.title} →
+        </a>
+      ) : <a href={`${base}/stages`} class="btn">Back to all stages</a>}
+    </nav>
+  </article>
+</BaseLayout>

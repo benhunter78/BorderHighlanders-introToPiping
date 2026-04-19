@@ -1,0 +1,648 @@
+{
+  "stage-01": [
+    {
+      "original": "Week1packet.pdf",
+      "file": "week1packet.pdf",
+      "ext": "pdf",
+      "size": 64464
+    }
+  ],
+  "stage-02": [
+    {
+      "original": "Week 2 exercises.pdf",
+      "file": "week-2-exercises.pdf",
+      "ext": "pdf",
+      "size": 63645
+    },
+    {
+      "original": "Week2packet.pdf",
+      "file": "week2packet.pdf",
+      "ext": "pdf",
+      "size": 112340
+    },
+    {
+      "original": "lowHand_G.pdf",
+      "file": "lowhand-g.pdf",
+      "ext": "pdf",
+      "size": 39406
+    }
+  ],
+  "stage-03": [
+    {
+      "original": "rhythm 1.pdf",
+      "file": "rhythm-1.pdf",
+      "ext": "pdf",
+      "size": 29897
+    },
+    {
+      "original": "rhythm 2.pdf",
+      "file": "rhythm-2.pdf",
+      "ext": "pdf",
+      "size": 31098
+    },
+    {
+      "original": "rhythm 3.pdf",
+      "file": "rhythm-3.pdf",
+      "ext": "pdf",
+      "size": 37866
+    },
+    {
+      "original": "rhythm 4.pdf",
+      "file": "rhythm-4.pdf",
+      "ext": "pdf",
+      "size": 41124
+    },
+    {
+      "original": "rhythm basics 2.pdf",
+      "file": "rhythm-basics-2.pdf",
+      "ext": "pdf",
+      "size": 26030
+    },
+    {
+      "original": "rhythm basics 3.pdf",
+      "file": "rhythm-basics-3.pdf",
+      "ext": "pdf",
+      "size": 23925
+    },
+    {
+      "original": "rhythm basics.pdf",
+      "file": "rhythm-basics.pdf",
+      "ext": "pdf",
+      "size": 23605
+    }
+  ],
+  "stage-04": [
+    {
+      "original": "Week3packet.pdf",
+      "file": "week3packet.pdf",
+      "ext": "pdf",
+      "size": 297185
+    },
+    {
+      "original": "Week4packet.pdf",
+      "file": "week4packet.pdf",
+      "ext": "pdf",
+      "size": 135880
+    },
+    {
+      "original": "beginning exercises 3.pdf",
+      "file": "beginning-exercises-3.pdf",
+      "ext": "pdf",
+      "size": 58212
+    },
+    {
+      "original": "beginning exercises 4.pdf",
+      "file": "beginning-exercises-4.pdf",
+      "ext": "pdf",
+      "size": 79785
+    },
+    {
+      "original": "scaleExercises.pdf",
+      "file": "scaleexercises.pdf",
+      "ext": "pdf",
+      "size": 264325
+    }
+  ],
+  "stage-05": [
+    {
+      "original": "Week5packet.pdf",
+      "file": "week5packet.pdf",
+      "ext": "pdf",
+      "size": 144301
+    },
+    {
+      "original": "Week6packet.pdf",
+      "file": "week6packet.pdf",
+      "ext": "pdf",
+      "size": 94907
+    },
+    {
+      "original": "beginning exercises 5.pdf",
+      "file": "beginning-exercises-5.pdf",
+      "ext": "pdf",
+      "size": 59417
+    },
+    {
+      "original": "beginning exercises 6.pdf",
+      "file": "beginning-exercises-6.pdf",
+      "ext": "pdf",
+      "size": 35056
+    },
+    {
+      "original": "beginning exercises 7.pdf",
+      "file": "beginning-exercises-7.pdf",
+      "ext": "pdf",
+      "size": 65447
+    },
+    {
+      "original": "beginning exercises 8.pdf",
+      "file": "beginning-exercises-8.pdf",
+      "ext": "pdf",
+      "size": 60728
+    },
+    {
+      "original": "grace notes (cuts).pdf",
+      "file": "grace-notes-cuts.pdf",
+      "ext": "pdf",
+      "size": 126085
+    }
+  ],
+  "stage-06": [
+    {
+      "original": "G-D-E_strike.pdf",
+      "file": "g-d-e-strike.pdf",
+      "ext": "pdf",
+      "size": 43711
+    },
+    {
+      "original": "Scale w grace notes.pdf",
+      "file": "scale-w-grace-notes.pdf",
+      "ext": "pdf",
+      "size": 40236
+    },
+    {
+      "original": "Week7packet.pdf",
+      "file": "week7packet.pdf",
+      "ext": "pdf",
+      "size": 242582
+    },
+    {
+      "original": "beginning exercises 9.pdf",
+      "file": "beginning-exercises-9.pdf",
+      "ext": "pdf",
+      "size": 93416
+    },
+    {
+      "original": "scale_highG.pdf",
+      "file": "scale-highg.pdf",
+      "ext": "pdf",
+      "size": 265728
+    }
+  ],
+  "stage-07": [
+    {
+      "original": "Scots Wha Hae (reduced).pdf",
+      "file": "scots-wha-hae-reduced.pdf",
+      "ext": "pdf",
+      "size": 33169
+    },
+    {
+      "original": "Scots Wha Hae (simplified).pdf",
+      "file": "scots-wha-hae-simplified.pdf",
+      "ext": "pdf",
+      "size": 33168
+    },
+    {
+      "original": "Scots Wha Hae.pdf",
+      "file": "scots-wha-hae.pdf",
+      "ext": "pdf",
+      "size": 33536
+    },
+    {
+      "original": "ScotsWhaHae info sheet 2.pdf",
+      "file": "scotswhahae-info-sheet-2.pdf",
+      "ext": "pdf",
+      "size": 121573
+    },
+    {
+      "original": "ScotsWhaHae info sheet.pdf",
+      "file": "scotswhahae-info-sheet.pdf",
+      "ext": "pdf",
+      "size": 168339
+    },
+    {
+      "original": "Week10packet.pdf",
+      "file": "week10packet.pdf",
+      "ext": "pdf",
+      "size": 100359
+    },
+    {
+      "original": "Week9packet.pdf",
+      "file": "week9packet.pdf",
+      "ext": "pdf",
+      "size": 231211
+    },
+    {
+      "original": "beginning exercises 10.pdf",
+      "file": "beginning-exercises-10.pdf",
+      "ext": "pdf",
+      "size": 37868
+    }
+  ],
+  "stage-08": [
+    {
+      "original": "CdoublingRF.pdf",
+      "file": "cdoublingrf.pdf",
+      "ext": "pdf",
+      "size": 190803
+    },
+    {
+      "original": "D throw prep (revised).pdf",
+      "file": "d-throw-prep-revised.pdf",
+      "ext": "pdf",
+      "size": 39112
+    },
+    {
+      "original": "D throws.pdf",
+      "file": "d-throws.pdf",
+      "ext": "pdf",
+      "size": 49475
+    },
+    {
+      "original": "DThrowPrep.mp3",
+      "file": "dthrowprep.mp3",
+      "ext": "mp3",
+      "size": 1158528
+    },
+    {
+      "original": "DThrowPrep.pdf",
+      "file": "dthrowprep.pdf",
+      "ext": "pdf",
+      "size": 39754
+    },
+    {
+      "original": "DThrowPrep2.mp3",
+      "file": "dthrowprep2.mp3",
+      "ext": "mp3",
+      "size": 1119360
+    },
+    {
+      "original": "DThrowPrep2.pdf",
+      "file": "dthrowprep2.pdf",
+      "ext": "pdf",
+      "size": 40148
+    },
+    {
+      "original": "Week13packet.pdf",
+      "file": "week13packet.pdf",
+      "ext": "pdf",
+      "size": 151755
+    }
+  ],
+  "stage-09": [
+    {
+      "original": "Week14packet.pdf",
+      "file": "week14packet.pdf",
+      "ext": "pdf",
+      "size": 156601
+    },
+    {
+      "original": "Week2(S2)packet.pdf",
+      "file": "week2s2packet.pdf",
+      "ext": "pdf",
+      "size": 658870
+    },
+    {
+      "original": "Week3(S2)packet.pdf",
+      "file": "week3s2packet.pdf",
+      "ext": "pdf",
+      "size": 409548
+    },
+    {
+      "original": "grips prep.pdf",
+      "file": "grips-prep.pdf",
+      "ext": "pdf",
+      "size": 41058
+    },
+    {
+      "original": "noteChanges.pdf",
+      "file": "notechanges.pdf",
+      "ext": "pdf",
+      "size": 39496
+    }
+  ],
+  "stage-10": [
+    {
+      "original": "Rowantree-Score_and_Parts.pdf",
+      "file": "rowantree-score-and-parts.pdf",
+      "ext": "pdf",
+      "size": 97750
+    }
+  ],
+  "stage-11": [
+    {
+      "original": "Mairi's Wedding (band).pdf",
+      "file": "mairis-wedding-band.pdf",
+      "ext": "pdf",
+      "size": 56796
+    },
+    {
+      "original": "Mairi's Weddingv4.pdf",
+      "file": "mairis-weddingv4.pdf",
+      "ext": "pdf",
+      "size": 52287
+    },
+    {
+      "original": "Mairi's Weddingv5.pdf",
+      "file": "mairis-weddingv5.pdf",
+      "ext": "pdf",
+      "size": 53164
+    },
+    {
+      "original": "Mairi's Weddingv6.pdf",
+      "file": "mairis-weddingv6.pdf",
+      "ext": "pdf",
+      "size": 54627
+    },
+    {
+      "original": "MairisWedding1.mp3",
+      "file": "mairiswedding1.mp3",
+      "ext": "mp3",
+      "size": 966528
+    },
+    {
+      "original": "MairisWedding1.pdf",
+      "file": "mairiswedding1.pdf",
+      "ext": "pdf",
+      "size": 52793
+    },
+    {
+      "original": "MairisWedding_marked.pdf",
+      "file": "mairiswedding-marked.pdf",
+      "ext": "pdf",
+      "size": 104579
+    },
+    {
+      "original": "MairisWeddingv2.pdf",
+      "file": "mairisweddingv2.pdf",
+      "ext": "pdf",
+      "size": 54117
+    },
+    {
+      "original": "MairisWeddingv3.pdf",
+      "file": "mairisweddingv3.pdf",
+      "ext": "pdf",
+      "size": 55037
+    }
+  ],
+  "stage-12": [
+    {
+      "original": "SkyeBoat1.pdf",
+      "file": "skyeboat1.pdf",
+      "ext": "pdf",
+      "size": 37513
+    },
+    {
+      "original": "SkyeBoat_45bpm.m4a",
+      "file": "skyeboat-45bpm.m4a",
+      "ext": "m4a",
+      "size": 817542
+    },
+    {
+      "original": "The_Skye_Boat_Song v2.pdf",
+      "file": "the-skye-boat-song-v2.pdf",
+      "ext": "pdf",
+      "size": 38895
+    },
+    {
+      "original": "skyeboat1.mp3",
+      "file": "skyeboat1.mp3",
+      "ext": "mp3",
+      "size": 2062568
+    }
+  ],
+  "stage-13": [
+    {
+      "original": "RF.pdf",
+      "file": "rf.pdf",
+      "ext": "pdf",
+      "size": 5399723
+    },
+    {
+      "original": "VFS.pdf",
+      "file": "vfs.pdf",
+      "ext": "pdf",
+      "size": 38198
+    },
+    {
+      "original": "Wings (reduced).pdf",
+      "file": "wings-reduced.pdf",
+      "ext": "pdf",
+      "size": 28260
+    },
+    {
+      "original": "Wings.pdf",
+      "file": "wings.pdf",
+      "ext": "pdf",
+      "size": 51208
+    },
+    {
+      "original": "YoungMan.pdf",
+      "file": "youngman.pdf",
+      "ext": "pdf",
+      "size": 53671
+    }
+  ],
+  "reference": [
+    {
+      "original": "Goal Setting.docx",
+      "file": "goal-setting.docx",
+      "ext": "docx",
+      "size": 14806
+    },
+    {
+      "original": "MUSA365-Semester1-handouts.pdf",
+      "file": "musa365-semester1-handouts.pdf",
+      "ext": "pdf",
+      "size": 1404175
+    },
+    {
+      "original": "PracticeLog.pdf",
+      "file": "practicelog.pdf",
+      "ext": "pdf",
+      "size": 205188
+    },
+    {
+      "original": "The Seven Habits of Successful Pipers.docx",
+      "file": "the-seven-habits-of-successful-pipers.docx",
+      "ext": "docx",
+      "size": 18638
+    },
+    {
+      "original": "The Seven Habits of Successful Pipers.pdf",
+      "file": "the-seven-habits-of-successful-pipers.pdf",
+      "ext": "pdf",
+      "size": 144073
+    },
+    {
+      "original": "bagpipeDiagram.pdf",
+      "file": "bagpipediagram.pdf",
+      "ext": "pdf",
+      "size": 135420
+    },
+    {
+      "original": "blank.pdf",
+      "file": "blank.pdf",
+      "ext": "pdf",
+      "size": 25406
+    },
+    {
+      "original": "briefHistory.pdf",
+      "file": "briefhistory.pdf",
+      "ext": "pdf",
+      "size": 57041
+    },
+    {
+      "original": "fingering chart.pdf",
+      "file": "fingering-chart.pdf",
+      "ext": "pdf",
+      "size": 170444
+    },
+    {
+      "original": "fingerings - Copy.png",
+      "file": "fingerings-copy.png",
+      "ext": "png",
+      "size": 57071
+    },
+    {
+      "original": "fingerings.jpg",
+      "file": "fingerings.jpg",
+      "ext": "jpg",
+      "size": 54327
+    },
+    {
+      "original": "fingerings.pdf",
+      "file": "fingerings.pdf",
+      "ext": "pdf",
+      "size": 136977
+    },
+    {
+      "original": "fingerings.png",
+      "file": "fingerings.png",
+      "ext": "png",
+      "size": 57071
+    },
+    {
+      "original": "fingerings.svg",
+      "file": "fingerings.svg",
+      "ext": "svg",
+      "size": 62700
+    },
+    {
+      "original": "fingerings.svg.svg",
+      "file": "fingerings-svg.svg",
+      "ext": "svg",
+      "size": 50554
+    },
+    {
+      "original": "fingerings_graceNotes.svg",
+      "file": "fingerings-gracenotes.svg",
+      "ext": "svg",
+      "size": 32407
+    },
+    {
+      "original": "handPosition.pdf",
+      "file": "handposition.pdf",
+      "ext": "pdf",
+      "size": 108671
+    },
+    {
+      "original": "looseHistory.docx",
+      "file": "loosehistory.docx",
+      "ext": "docx",
+      "size": 18039
+    }
+  ],
+  "syllabi": [
+    {
+      "original": "Fall23 final grading rubric.pdf",
+      "file": "fall23-final-grading-rubric.pdf",
+      "ext": "pdf",
+      "size": 97208
+    },
+    {
+      "original": "Fall23-outline.docx",
+      "file": "fall23-outline.docx",
+      "ext": "docx",
+      "size": 44974
+    },
+    {
+      "original": "Final2023.docx",
+      "file": "final2023.docx",
+      "ext": "docx",
+      "size": 97734
+    },
+    {
+      "original": "Final_Fall2023.pdf",
+      "file": "final-fall2023.pdf",
+      "ext": "pdf",
+      "size": 85927
+    },
+    {
+      "original": "MUSA365syllabusF23.pdf",
+      "file": "musa365syllabusf23.pdf",
+      "ext": "pdf",
+      "size": 181818
+    },
+    {
+      "original": "MusA365SyllabusFall22.pdf.pdf",
+      "file": "musa365syllabusfall22-pdf.pdf",
+      "ext": "pdf",
+      "size": 181858
+    },
+    {
+      "original": "MusA365SyllabusSpring23.pdf",
+      "file": "musa365syllabusspring23.pdf",
+      "ext": "pdf",
+      "size": 90388
+    },
+    {
+      "original": "Scale rubric.docx",
+      "file": "scale-rubric.docx",
+      "ext": "docx",
+      "size": 15000
+    },
+    {
+      "original": "ScaleRubric.pdf",
+      "file": "scalerubric.pdf",
+      "ext": "pdf",
+      "size": 43946
+    },
+    {
+      "original": "Syllabus-Spring24.docx",
+      "file": "syllabus-spring24.docx",
+      "ext": "docx",
+      "size": 21469
+    },
+    {
+      "original": "Syllabus-Spring24.pdf",
+      "file": "syllabus-spring24.pdf",
+      "ext": "pdf",
+      "size": 223140
+    },
+    {
+      "original": "syllabus 2.docx",
+      "file": "syllabus-2.docx",
+      "ext": "docx",
+      "size": 21767
+    },
+    {
+      "original": "syllabus.docx",
+      "file": "syllabus.docx",
+      "ext": "docx",
+      "size": 21122
+    },
+    {
+      "original": "syllabusF23.docx",
+      "file": "syllabusf23.docx",
+      "ext": "docx",
+      "size": 21450
+    }
+  ],
+  "listening": [
+    {
+      "original": "LamentMacSwan.pdf",
+      "file": "lamentmacswan.pdf",
+      "ext": "pdf",
+      "size": 74081
+    }
+  ],
+  "instructor": [
+    {
+      "original": "_START HERE - Instructor Guide.docx",
+      "file": "instructor-guide.docx",
+      "ext": "docx",
+      "size": 34367
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import StageCard from '../components/StageCard.astro';
+import stages from '../data/stages.ts';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const sem1 = stages.filter((s) => s.semester === 1);
+const sem2 = stages.filter((s) => s.semester === 2);
+---
+<BaseLayout title="Home">
+  <section class="bg-tartan-800 text-tartan-50">
+    <div class="max-w-6xl mx-auto px-4 py-14">
+      <p class="uppercase tracking-widest text-tartan-200 text-xs">The Stepwise Piper</p>
+      <h1 class="mt-2 text-4xl sm:text-5xl font-display font-semibold text-white leading-tight">
+        From first sound to band-ready performance in thirteen stages.
+      </h1>
+      <p class="mt-4 max-w-2xl text-tartan-100">
+        A curriculum for the Great Highland Bagpipe — for students of the Border Highlanders and the instructors who guide them.
+        Every stage has a reason, a plan, a checkpoint, and its own handouts.
+      </p>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href={`${base}/stages`} class="btn bg-white text-tartan-800 hover:bg-tartan-100">Browse the stages</a>
+        <a href={`${base}/instructor-guide`} class="btn-ghost border-tartan-200 text-tartan-100 hover:bg-tartan-700">Instructor guide</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-6xl mx-auto px-4 py-10">
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="card p-5">
+        <h3 class="font-display text-lg text-tartan-900">Grace notes are cuts, not ornaments</h3>
+        <p class="text-sm text-tartan-700 mt-2">On a wind instrument with continuous sound, grace notes are the only way to articulate — they are how pipers separate notes. Teach them from day one as structural.</p>
+      </div>
+      <div class="card p-5">
+        <h3 class="font-display text-lg text-tartan-900">Tunes are learned in layers</h3>
+        <p class="text-sm text-tartan-700 mt-2">Every tune here has a simplified version, a reduced version, and a full version. Melody first; ornaments added one pass at a time.</p>
+      </div>
+      <div class="card p-5">
+        <h3 class="font-display text-lg text-tartan-900">Practice is a habit, not an event</h3>
+        <p class="text-sm text-tartan-700 mt-2">Daily 15–20 minute practice with a log outperforms a two-hour Sunday cram. Start the log immediately and revisit goals often.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-6xl mx-auto px-4 pb-10">
+    <div class="flex items-baseline justify-between">
+      <h2 class="text-2xl font-display font-semibold text-tartan-900">Semester 1 — Practice Chanter Foundations</h2>
+      <a class="text-sm text-tartan-700 hover:text-tartan-900" href={`${base}/stages`}>See all stages →</a>
+    </div>
+    <div class="mt-5 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      {sem1.map((s) => <StageCard stage={s} />)}
+    </div>
+  </section>
+
+  <section class="max-w-6xl mx-auto px-4 pb-12">
+    <h2 class="text-2xl font-display font-semibold text-tartan-900">Semester 2 — Tunes, Embellishments & Band Readiness</h2>
+    <div class="mt-5 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      {sem2.map((s) => <StageCard stage={s} />)}
+    </div>
+  </section>
+
+  <section class="max-w-6xl mx-auto px-4 pb-16">
+    <div class="card p-6 bg-tartan-100/60 border-tartan-300">
+      <h3 class="text-lg font-display font-semibold text-tartan-900">Honor the checkpoints.</h3>
+      <p class="mt-2 text-tartan-800">
+        The most common failure mode in piping pedagogy is letting a student advance on the fingering of a new skill before the previous one is clean.
+        The scale must be clean before grace notes go on it; grace notes must shorten before tunes are attempted. Every stage lists a mastery checkpoint —
+        if a student can't pass it, stay there, even if the calendar suggests moving on.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

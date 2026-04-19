@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-tartan-50 text-tartan-900 font-body antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display text-tartan-800;
+  }
+  a {
+    @apply underline-offset-2;
+  }
+}
+
+@layer components {
+  .prose-page {
+    @apply max-w-3xl mx-auto px-4 py-10;
+  }
+  .btn {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-md bg-tartan-700 text-tartan-50 hover:bg-tartan-800 transition no-underline;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 px-3 py-1.5 rounded-md border border-tartan-300 text-tartan-800 hover:bg-tartan-100 transition no-underline;
+  }
+  .card {
+    @apply bg-white border border-tartan-200 rounded-lg shadow-sm;
+  }
+}

@@ -8,6 +8,9 @@ dist/
 # System
 .DS_Store
 
+# Claude Code worktrees (local only)
+.claude/
+
 # Env
 .env
 .env.local
